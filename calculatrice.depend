@@ -1,0 +1,13 @@
+# depslib dependency file v1.0
+1769557833 source:c:\users\hp\desktop\diti3\langage c\chap7_les modules\projet1\calculatrice\calculatrice\operations.c
+	"headers.h"
+
+1769560600 source:c:\users\hp\desktop\diti3\langage c\chap7_les modules\projet1\calculatrice\calculatrice\main.c
+	"headers.h"
+
+1769557501 c:\users\hp\desktop\diti3\langage c\chap7_les modules\projet1\calculatrice\calculatrice\headers.h
+	<stdio.h>
+	"operations.h"
+
+1769557501 c:\users\hp\desktop\diti3\langage c\chap7_les modules\projet1\calculatrice\calculatrice\operations.h
+
